@@ -1,0 +1,44 @@
+# CMake build directories and generated files
+build/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+*.ninja
+.ninja_deps
+.ninja_log
+CMakeUserPresets.json
+
+# Compiled binaries and object files
+*.elf
+*.bin
+*.hex
+*.srec
+*.map
+*.list
+*.lst
+*.o
+*.obj
+*.d
+*.a
+*.su
+*.cyclo
+
+# STM32CubeIDE / Eclipse metadata and debug launches
+.settings/
+.metadata/
+.cproject
+.project
+*.launch
+Debug/
+Release/
+
+# STM32CubeMX temporary files
+*.bak
+*.ioc~
+mx.scratch
+
+# macOS Finder files
+.DS_Store

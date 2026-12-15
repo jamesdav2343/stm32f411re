@@ -98,11 +98,12 @@ int main(void)
   while (1)
   {
     /* USER CODE END WHILE */
-	  HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_5);
-	  HAL_Delay(500);
-
     /* USER CODE BEGIN 3 */
+	HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_5);
+	HAL_Delay(100);
+	HAL_UART_Transmit(&huart2, (uint8_t*)"hello mac\r\n", 11, 100);
   }
+
   /* USER CODE END 3 */
 }
 
